@@ -1,0 +1,41 @@
+=== Student Data ===
+
+Student ID: S001
+Name: Kabilan
+Subjects:
+ - Maths: 80.0
+ - English: 70.0
+Average: 75.00
+Grade: B
+
+-------------------
+
+Student ID: S003
+Name: Jery
+Subjects:
+ - Science: 85.0
+ - Maths: 95.0
+ - English: 75.0
+Average: 85.00
+Grade: A
+
+-------------------
+
+Student ID: John
+Name: S004
+Subjects:
+ - Science: 60.0
+ - Maths: 76.0
+ - English: 80.0
+Average: 72.00
+Grade: B
+
+-------------------
+Student ID: Nithan
+Name: S005
+Subjects:
+ - Science: 84.0
+ - Maths: 92.0
+ - English: 85.0
+-------------------
+
